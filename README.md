@@ -40,7 +40,7 @@ See [`INSTALL.md`](INSTALL.md) for full setup and usage instructions.
 
 ## Architecture
 
-`install.sh` provisions dependencies and seeds demo data so the app starts with something real to explore. The Full-stack app codebase (57 files) is self-contained — no external services needed to evaluate it. Top-level layout: `assets/`, `pipewatch/`, `tests/`. See [`INSTALL.md`](INSTALL.md) for complete setup instructions.
+`install.sh` provisions dependencies and seeds demo data so the app starts with something real to explore. The Full-stack app codebase (46 files) is self-contained — no external services needed to evaluate it. Top-level layout: `assets/`, `pipewatch/`, `tests/`. See [`INSTALL.md`](INSTALL.md) for complete setup instructions.
 
 ## Usage guide
 
